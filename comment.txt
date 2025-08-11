@@ -1,0 +1,9 @@
+uv init hello-mcp
+cd hello-mcp  -> code .
+uv venv .venv   -> .venv\Scripts\activate
+uv add mcp
+uv run uvicorn main:mcp_app
+uv add requests
+uv pip install pillow
+
+
